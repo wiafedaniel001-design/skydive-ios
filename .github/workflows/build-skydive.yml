@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   check-xcode:
-    runs-on: xcode-27
+   runs-on: xcode-27
     timeout-minutes: 10
 
     steps:
