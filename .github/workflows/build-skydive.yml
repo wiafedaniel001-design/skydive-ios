@@ -8,13 +8,11 @@ permissions:
 
 jobs:
   check-xcode:
-   runs-on: xcode-27
+    runs-on: xcode-27
     timeout-minutes: 10
-
     steps:
       - name: Check available Xcode versions
         run: |
           ls /Applications | grep Xcode
           xcodebuild -version
           xcodebuild -showsdks
-          
